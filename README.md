@@ -2,9 +2,6 @@
 
 # 🌌 NEXUS: Cognitive Knowledge Fabric (Living Prototype)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
 [![Stack](https://img.shields.io/badge/stack-FastAPI%20%E2%80%A2%20Python%203.11-blue)](#)
 [![Status](https://img.shields.io/badge/status-genesis--node-9b59b6)](#)
